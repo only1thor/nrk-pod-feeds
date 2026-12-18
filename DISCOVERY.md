@@ -1,4 +1,8 @@
 # Podcast Discovery Changelog  
+### 2026-12-18  
+- Added podcast 'Dejpelistie' (`dejpelistie`)  
+- Updated podcast 'Strid – de norske borgerkrigene' (`strid`)  
+- Updated podcast 'Åpen bok' (`bok_i_p2`)  
 ### 2026-12-17  
 - Updated podcast 'Juorre' (`juorre`)  
 ### 2026-12-10  
