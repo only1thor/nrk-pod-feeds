@@ -126,7 +126,7 @@ const feeds = [
   {
     "id": "bok_i_p2",
     "title": "De 10 siste fra Åpen bok",
-    "season": "LATEST_SEASON",
+    "season": null,
     "enabled": true
   },
   {
@@ -186,6 +186,12 @@ const feeds = [
   {
     "id": "debatten",
     "title": "De 10 siste fra Debatten",
+    "season": null,
+    "enabled": true
+  },
+  {
+    "id": "dejpelistie",
+    "title": "De 10 siste fra Dejpelistie",
     "season": null,
     "enabled": true
   },
@@ -1514,7 +1520,7 @@ const feeds = [
     "id": "strid",
     "title": "De 10 siste fra Strid – de norske borgerkrigene",
     "season": null,
-    "enabled": false
+    "enabled": true
   },
   {
     "id": "stroemwasenius",
