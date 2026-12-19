@@ -1,4 +1,6 @@
 # Podcast Discovery Changelog  
+### 2026-12-19  
+- Updated podcast 'Hele historien' (`hele_historien`)  
 ### 2026-12-18  
 - Added podcast 'Dejpelistie' (`dejpelistie`)  
 - Updated podcast 'Strid – de norske borgerkrigene' (`strid`)  
