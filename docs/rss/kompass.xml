@@ -8,10 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:58:33 +0000</lastBuildDate>
-    <pubDate>Tue, 22 Dec 2026 12:45:00 +0100</pubDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:45:18 +0000</lastBuildDate>
+    <pubDate>Tue, 22 Dec 2026 14:02:00 +0100</pubDate>
     <itunes:block>Yes</itunes:block>
     <itunes:image href="https://gfx.nrk.no/oRq5i_gA9ar2PEwFR5tG1QtpwR7B2D_eCu1qGi1vMgSw.jpg"/>
+    <item>
+      <title>Hvem er den moderne heksa?</title>
+      <description><![CDATA[Fra grusomme skjebner på bålet, til feministisk kraftuttrykk. Heks har gått fra å være skjellsord til å bli noe mange kvinner vil være.]]></description>
+      <guid isPermaLink="false">https://podkast.nrk.no/fil/kompass/4d2ca0a7-d543-411d-ac56-28a537033ba3_f27e3b7a-e0c1-4bda-afb7-ab8536427157_ID192MP3.mp3</guid>
+      <enclosure url="https://podkast.nrk.no/fil/kompass/4d2ca0a7-d543-411d-ac56-28a537033ba3_f27e3b7a-e0c1-4bda-afb7-ab8536427157_ID192MP3.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>18:08</itunes:duration>
+      <pubDate>Tue, 22 Dec 2026 14:02:00 +0100</pubDate>
+      <itunes:image href="https://gfx.nrk.no/HxOYWcvZg9TLnZCFlJ9oxA1I-fG0t16Y-_MYjeca7MFw.jpg"/>
+    </item>
     <item>
       <title>Mitt spesielle 2026: Elpida Stojcevska</title>
       <description><![CDATA[2026 ble et stort år for LIS-skuespiller Elpida Stojcevska. Hun spiller den dyktige, men egenrådige Petra i den populære serien. Hvordan var det å gjøre sin første TV-rolle med så kjente skuespillere?]]></description>
@@ -93,15 +102,6 @@
       <itunes:duration>14:06</itunes:duration>
       <pubDate>Mon, 30 Nov 2026 06:04:00 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/iCYi34tHaiH_DnzN4d7VzQqs-7nrFv811OW8FocObcdQ.jpg"/>
-    </item>
-    <item>
-      <title>Åndelighet på Granka</title>
-      <description><![CDATA[Da regissør Itonje Søimer Guttormsen skulle velge ut hovedrolleinnhaver til filmen Butterfly, brukte hun tarotkort og pendel for å få råd. Dermed ble hun sikker på at Renate Reinsve var den rette for rollen.]]></description>
-      <guid isPermaLink="false">https://podkast.nrk.no/fil/kompass/68918bba-20d7-4272-918b-ba20d722728f_1_ID192MP3.mp3</guid>
-      <enclosure url="https://podkast.nrk.no/fil/kompass/68918bba-20d7-4272-918b-ba20d722728f_1_ID192MP3.mp3" length="0" type="audio/mpeg"/>
-      <itunes:duration>20:23</itunes:duration>
-      <pubDate>Tue, 06 Oct 2026 06:03:00 +0200</pubDate>
-      <itunes:image href="https://gfx.nrk.no/qHXztCs-ngJ3VRkzsXSZWwJZCBwF7EycJ4GTydRQurNw.jpg"/>
     </item>
   </channel>
 </rss>
